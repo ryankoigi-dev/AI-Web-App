@@ -205,7 +205,9 @@ It is suitable for:
 ## 👤 Author
 
 **Ryan Koigi Njuguna**
+
 BSc Records Management & Information Technology
+
 Kenyatta University
 
 ---
@@ -213,7 +215,3 @@ Kenyatta University
 ## 📄 License
 
 This project is developed for educational and research purposes. Licensing may be adapted for institutional or commercial deployment.
-
-
-
-Just tell me the next move 🚀
